@@ -1,7 +1,7 @@
 {
   "name": "Mi juego F1",
   "short_name": "F1",
-  "id": "./",
+  "id": "/mif1/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
