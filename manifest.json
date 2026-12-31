@@ -1,4 +1,5 @@
-  "name": "Mi juego F1",
+  {
+    "name": "Mi juego F1",
   "short_name": "F1",
   "id": "/mif1/",
   "start_url": "./",
